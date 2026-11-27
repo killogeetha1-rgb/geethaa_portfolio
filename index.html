@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10111b">
+<title>Killo Geetha | Portfolio</title>
+<style>
+:root{--bg:#10111b;--panel:#191b29;--text:#f7f5ff;--muted:#b9b8ca;--pink:#ff7bc8;--violet:#a88bff;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 10%,#43234a55,transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,91%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}.logo{font-weight:900;letter-spacing:-1px;font-size:21px}.logo b{color:var(--pink)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--pink)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;padding:85px 0 78px}.pill{display:inline-flex;gap:9px;align-items:center;border:1px solid #ff7bc844;background:#ff7bc80d;color:#ffd5ef;padding:9px 14px;border-radius:40px;font-size:13px}.dot{width:7px;height:7px;border-radius:50%;background:#77e4ae;box-shadow:0 0 12px #77e4ae}
+h1{font-size:clamp(48px,7.5vw,86px);line-height:.98;letter-spacing:-5px;margin:22px 0 18px}h1 span{background:linear-gradient(100deg,var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}.intro{font-size:18px;line-height:1.8;color:var(--muted);max-width:590px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:12px;font-weight:750;font-size:14px;transition:.22s}.primary{background:linear-gradient(110deg,var(--pink),var(--violet));color:#17121e;box-shadow:0 10px 30px #c56fc52a}.secondary{border:1px solid var(--line);background:#ffffff08}.btn:hover{transform:translateY(-3px)}
+.photo-wrap{position:relative;width:min(340px,100%);margin:auto}.photo-wrap:before{content:"";position:absolute;inset:-14px;border:1px solid #ff7bc866;border-radius:34px;transform:rotate(5deg)}.photo-wrap:after{content:"";position:absolute;width:95px;height:95px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--violet));filter:blur(42px);opacity:.45;right:-24px;top:8px}.photo{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:28px;border:1px solid #ffffff30;box-shadow:0 28px 80px #0007}
+.section{padding:55px 0}.section-title{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:28px}.kicker{font-size:12px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:var(--pink)}h2{font-size:clamp(32px,4vw,46px);letter-spacing:-2px;margin:10px 0 0}.section-title p{max-width:430px;color:var(--muted);line-height:1.7;margin:0}
+.about-card,.skill-card,.project-card{background:linear-gradient(145deg,#ffffff0b,#ffffff04);border:1px solid var(--line);border-radius:22px;padding:27px}.about-card p{color:var(--muted);line-height:1.9;margin:0}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill-card{display:flex;align-items:center;gap:13px;min-height:90px;transition:.25s}.skill-card:hover{transform:translateY(-5px);border-color:#ff7bc866;background:#ff7bc80a}.skill-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#ff7bc826,#a88bff26);color:#ffc6e9;font-weight:900}.skill-card strong{font-size:15px}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project-card{min-height:205px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.project-card:hover{transform:translateY(-5px);border-color:#a88bff66}.project-top{display:flex;justify-content:space-between;color:var(--pink);font-size:12px;letter-spacing:1px;font-weight:800}.project-card h3{font-size:23px;margin:20px 0 9px}.project-card p{color:var(--muted);line-height:1.7;margin:0}.project-link{margin-top:18px;color:#d8caff;font-weight:700;font-size:14px}
+.contact{margin:55px auto 30px;border:1px solid var(--line);border-radius:26px;padding:40px;background:linear-gradient(120deg,#ff7bc814,#a88bff15)}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{margin-bottom:10px}.contact p{color:var(--muted);line-height:1.7}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact-links a{border:1px solid var(--line);background:#ffffff08;padding:12px 15px;border-radius:11px;font-size:14px;font-weight:700}.contact-links a:hover{border-color:var(--pink)}
+footer{display:flex;justify-content:space-between;padding:25px 0 35px;color:#88899c;font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:60px 0;gap:45px}.hero-copy{order:1}.photo-wrap{order:0;width:min(270px,80%)}h1{letter-spacing:-3px}.skill-grid{grid-template-columns:repeat(2,1fr)}.section-title{display:block}.section-title p{margin-top:14px}.contact-inner{display:block}.contact-links{margin-top:20px}.navlinks{gap:13px}.navlinks a{font-size:12px}}
+@media(max-width:460px){.navlinks a:nth-child(2){display:none}.skill-grid,.project-grid{grid-template-columns:1fr}.about-card,.skill-card,.project-card{padding:21px}.contact{padding:26px}.hero{padding-top:45px}}
+</style>
+</head>
+<body>
+<header class="container">
+<nav><a class="logo" href="#">GEETHA<b>.</b></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+</header>
+<main>
+<section class="container hero">
+<div class="hero-copy">
+<div class="pill"><span class="dot"></span> Open to learning & opportunities</div>
+<h1>Hi, I'm<br><span>Killo Geetha</span></h1>
+<p class="intro">A passionate web developer who enjoys turning ideas into clean, interactive, and user-friendly digital experiences.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="#contact">Get in touch</a></div>
+</div>
+<div class="photo-wrap"><img class="photo" src="assets/geetha-profile.png" alt="Killo Geetha profile photo"></div>
+</section>
+<section class="container section" id="about">
+<div class="section-title"><div><div class="kicker">A little introduction</div><h2>About me</h2></div><p>Curious by nature. Creative by practice. Always growing through code.</p></div>
+<div class="about-card"><p>I'm <strong>Killo Geetha</strong>, interested in web development and building meaningful projects. I work with front-end technologies and explore back-end development, programming, and databases. I love learning new tools, improving my skills, and creating websites that are both attractive and easy to use.</p></div>
+</section>
+<section class="container section" id="skills">
+<div class="section-title"><div><div class="kicker">My toolkit</div><h2>Skills & technologies</h2></div><p>Tools and technologies I'm learning and working with.</p></div>
+<div class="skill-grid">
+<div class="skill-card"><span class="skill-icon">5</span><strong>HTML</strong></div>
+<div class="skill-card"><span class="skill-icon">3</span><strong>CSS</strong></div>
+<div class="skill-card"><span class="skill-icon">JS</span><strong>JavaScript</strong></div>
+<div class="skill-card"><span class="skill-icon">Py</span><strong>Python</strong></div>
+<div class="skill-card"><span class="skill-icon">⚛</span><strong>React JS</strong></div>
+<div class="skill-card"><span class="skill-icon">N</span><strong>Node JS</strong></div>
+<div class="skill-card"><span class="skill-icon">DB</span><strong>Database</strong></div>
+</div>
+</section>
+<section class="container section" id="projects">
+<div class="section-title"><div><div class="kicker">What I've been building</div><h2>Featured work</h2></div><p>Explore my projects and repositories. More work and experiments are available on GitHub.</p></div>
+<div class="project-grid">
+<article class="project-card"><div><div class="project-top"><span>WEB PROJECT</span><span>01</span></div><h3>Spam Geetha</h3><p>A personal web project showcasing my work and web development practice.</p></div><a class="project-link" href="https://spamgeetha.netlify.app/" target="_blank" rel="noopener noreferrer">Visit live website ↗</a></article>
+<article class="project-card"><div><div class="project-top"><span>CODE & EXPERIMENTS</span><span>02</span></div><h3>GitHub repositories</h3><p>Browse my code, practice projects, and development experiments.</p></div><a class="project-link" href="https://github.com/killogeetha1-rgb?tab=repositories" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></article>
+</div>
+</section>
+<section class="container contact" id="contact"><div class="contact-inner"><div><div class="kicker">Let's connect</div><h2>Let's create<br>something good.</h2><p>Have an idea, project, or opportunity? I'd love to connect.</p></div><div class="contact-links"><a href="https://spamgeetha.netlify.app/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a><a href="https://github.com/killogeetha1-rgb?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+</main>
+<footer class="container"><span>© 2026 Killo Geetha</span><span>Designed with creativity & code.</span></footer>
+</body>
+</html>
